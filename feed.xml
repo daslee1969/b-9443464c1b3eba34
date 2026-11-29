@@ -5,6 +5,10 @@
 <description>Private briefings for David Lee.</description><itunes:author>Grok Bot</itunes:author>
 <itunes:image href="https://daslee1969.github.io/b-9443464c1b3eba34/cover.jpg"/><itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
 <itunes:block>Yes</itunes:block>
+<item><title>Free, Cheap, Good Enough: Eric Schmidt Scores the US–China AI Race</title><description>Eric Schmidt says China closed to about six months behind despite US chip controls, and that cheap Chinese open-weight models could win most of the world. Maya and Sam walk his scorecard, check his numbers, and give their own take on what it means for on-device AI.</description>
+<enclosure url="https://daslee1969.github.io/b-9443464c1b3eba34/episodes/2026-11-29-schmidt-us-china.mp3" length="9277484" type="audio/mpeg"/>
+<guid isPermaLink="false">2026-11-29-schmidt-us-china</guid><pubDate>Sun, 29 Nov 2026 09:16:59 -0800</pubDate>
+<itunes:duration>579</itunes:duration><itunes:explicit>false</itunes:explicit></item>
 <item><title>Pinker vs. the Doomers: A Chain of Long Shots</title><description>Steven Pinker's Quillette reply to Scott Alexander on AI doom: why he calls p(doom) 'moods with decimal points,' why intelligence is a mechanism and not magic, and his case for 'normie safety.' Claim-check corrections on air. Closing segment is the hosts' own view.</description>
 <enclosure url="https://daslee1969.github.io/b-9443464c1b3eba34/episodes/2026-11-24-pinker-ai-doom.mp3" length="9166124" type="audio/mpeg"/>
 <guid isPermaLink="false">2026-11-24-pinker-ai-doom</guid><pubDate>Tue, 24 Nov 2026 14:03:27 -0800</pubDate>
